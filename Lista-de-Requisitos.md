@@ -34,4 +34,4 @@
 
 ---
 
-[Anterior: Home](./Requisitos.md) | [Siguiente: Características Adicionales](./Caracteristicas-Adicionales.md)
+[Anterior: Home](Home) | [Siguiente: Características Adicionales](./Caracteristicas-Adicionales.md)
