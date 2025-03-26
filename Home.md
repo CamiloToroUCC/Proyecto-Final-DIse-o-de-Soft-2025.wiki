@@ -6,4 +6,4 @@ Reservas de Hoteles
 Proyecto para la reserva de habitaciones para Hoteles
 
 ## Índice
-1. [Tabla de Requisitos](Lista de Requisitos)
+1. [Tabla de Requisitos](Lista%20de%20Requisitos)
